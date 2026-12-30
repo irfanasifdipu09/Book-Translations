@@ -1,0 +1,7 @@
+# Raw copyrighted material — never commit or serve these files.
+*.pdf
+*.epub
+**/source/
+**/source_chunks/
+**/vocab_candidates.json
+**/dict_batches/
